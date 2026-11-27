@@ -42,6 +42,20 @@
         "TestDbNew"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "Export TestDbNew",
+      "ProductDescription": "",
+      "ProductVersion": "2",
+      "ProductAuthor": "karthik",
+      "ProductCreatedOn": "2026-11-27T10:07:21Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "Export",
+        "TestDbNew"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
