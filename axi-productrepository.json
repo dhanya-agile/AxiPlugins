@@ -1,0 +1,19 @@
+{
+  "ManagerType": "Product",
+  "Products": [
+    {
+      "ProductName": "Export TestDb",
+      "ProductDescription": "",
+      "ProductVersion": "1",
+      "ProductAuthor": "karthik",
+      "ProductCreatedOn": "2026-11-27T09:51:25Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "Export",
+        "TestDb"
+      ],
+      "Category": "Enterprise"
+    }
+  ]
+}
