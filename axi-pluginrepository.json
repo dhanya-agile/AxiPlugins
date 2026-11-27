@@ -42,6 +42,20 @@
         "005"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "Plugin 006",
+      "ProductDescription": "This is plugin6",
+      "ProductVersion": "1",
+      "ProductAuthor": "dhanya",
+      "ProductCreatedOn": "2026-11-27T14:11:33Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "Plugin",
+        "006"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
