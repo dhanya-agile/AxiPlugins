@@ -1,5 +1,5 @@
 {
-  "ManagerType": "plugin",
+  "ManagerType": "Plugin",
   "Products": [
     {
       "ProductName": "Plugin 003",
@@ -12,6 +12,20 @@
       "Tags": [
         "Plugin",
         "003"
+      ],
+      "Category": "Enterprise"
+    },
+    {
+      "ProductName": "Plugin 004",
+      "ProductDescription": "This is plugin 4",
+      "ProductVersion": "1",
+      "ProductAuthor": "dhanya",
+      "ProductCreatedOn": "2026-11-27T13:28:51Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "Plugin",
+        "004"
       ],
       "Category": "Enterprise"
     }
