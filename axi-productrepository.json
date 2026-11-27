@@ -56,6 +56,20 @@
         "TestDbNew"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "Plugin 002",
+      "ProductDescription": "This is plugin 2",
+      "ProductVersion": "1",
+      "ProductAuthor": "dhanya",
+      "ProductCreatedOn": "2026-11-27T13:11:11Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "Plugin",
+        "002"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
