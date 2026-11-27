@@ -1,0 +1,19 @@
+{
+  "ManagerType": "plugin",
+  "Products": [
+    {
+      "ProductName": "Plugin 003",
+      "ProductDescription": "THis is plugin 3",
+      "ProductVersion": "1",
+      "ProductAuthor": "dhanya",
+      "ProductCreatedOn": "2026-11-27T13:24:48Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "Plugin",
+        "003"
+      ],
+      "Category": "Enterprise"
+    }
+  ]
+}
